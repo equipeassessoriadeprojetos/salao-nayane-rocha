@@ -1,611 +1,74 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Salão Nayane Rocha | Itapevi - SP</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #FAF6F1;
-      --surface: #FFFFFF;
-      --text: #1E1815;
-      --muted: #6C6159;
-      --gold: #A9834B;
-      --gold-dark: #7E5E31;
-      --gold-soft: #F4ECE0;
-      --border: #E8DFD3;
-      --espresso: #241C17;
-      --shadow: 0 12px 30px rgba(30, 24, 21, 0.07);
-    }
+<option>Mechas & Iluminação</option>
+<option>Hidratação Profunda</option>
+<option>Design de Sobrancelhas</option>
+</select>
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      -webkit-tap-highlight-color: transparent;
-    }
+<button class="whatsapp-btn" id="agendarBtn">
+Solicitar Horário no WhatsApp
+</button>
 
-    html {
-      scroll-behavior: smooth;
-    }
+</div>
 
-    body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      background: #ECE6DE;
-      color: var(--text);
-      display: flex;
-      justify-content: center;
-      min-height: 100vh;
-    }
+</section>
 
-    .app {
-      width: 100%;
-      max-width: 440px;
-      background: var(--bg);
-      min-height: 100vh;
-      padding-bottom: 96px;
-      box-shadow: 0 0 45px rgba(0, 0, 0, 0.12);
-    }
+<a class="floating"
+href="https://wa.me/5511951131347"
+target="_blank">
+💬
+</a>
 
-    header {
-      background: linear-gradient(180deg, #EFE5D6 0%, var(--bg) 100%);
-      padding: 26px 20px 22px;
-      border-bottom: 1px solid var(--border);
-      text-align: center;
-    }
+<div class="bottom">
 
-    .top-pill {
-      display: inline-block;
-      font-size: 11px;
-      letter-spacing: 1.8px;
-      text-transform: uppercase;
-      font-weight: 700;
-      color: var(--gold-dark);
-      background: rgba(169, 131, 75, 0.14);
-      padding: 5px 12px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-    }
+<div>
+<small>WhatsApp</small><br>
+<strong>(11) 95113-1347</strong>
+</div>
 
-    h1 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 36px;
-      font-weight: 600;
-      line-height: 1.05;
-      color: var(--text);
-    }
+<button onclick="document.getElementById('agendar').scrollIntoView({behavior:'smooth'})">
+Agendar
+</button>
 
-    .meta-line {
-      margin-top: 8px;
-      font-size: 12.5px;
-      color: var(--muted);
-      line-height: 1.5;
-    }
+</div>
 
-    .rating-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      margin-top: 10px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--gold-dark);
-    }
+</main>
 
-    .hero-card {
-      margin: 18px 20px 0;
-      border-radius: 20px;
-      overflow: hidden;
-      background: var(--espresso);
-      color: #FFF;
-      box-shadow: var(--shadow);
-      position: relative;
-    }
+<script>
 
-    .hero-card img {
-      width: 100%;
-      height: 215px;
-      object-fit: cover;
-      display: block;
-      opacity: 0.78;
-    }
+const slides=document.querySelectorAll('.slide');
 
-    .hero-overlay {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(24,18,14,0.1) 20%, rgba(24,18,14,0.88) 100%);
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-      padding: 18px;
-    }
+let current=0;
 
-    .hero-overlay small {
-      text-transform: uppercase;
-      letter-spacing: 1.6px;
-      font-size: 10.5px;
-      color: #E7CCA0;
-      font-weight: 700;
-      margin-bottom: 4px;
-    }
+setInterval(()=>{
 
-    .hero-overlay h2 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 28px;
-      line-height: 1.08;
-      font-weight: 600;
-    }
+slides[current].classList.remove('active');
 
-    .hero-overlay p {
-      font-size: 12.5px;
-      color: #EFE8DE;
-      margin-top: 6px;
-    }
+current++;
 
-    section {
-      padding: 22px 20px 4px;
-    }
+if(current>=slides.length){
+current=0;
+}
 
-    .section-title {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 26px;
-      font-weight: 600;
-      color: var(--text);
-    }
+slides[current].classList.add('active');
 
-    .section-desc {
-      font-size: 12.5px;
-      color: var(--muted);
-      margin: 4px 0 14px;
-    }
+},3000);
 
-    .tabs {
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      padding-bottom: 8px;
-      margin-bottom: 12px;
-      scrollbar-width: none;
-    }
+document.getElementById('agendarBtn').addEventListener('click',()=>{
 
-    .tabs::-webkit-scrollbar {
-      display: none;
-    }
+const nome=document.getElementById('nome').value || 'Cliente';
 
-    .tab {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--muted);
-      padding: 8px 14px;
-      border-radius: 999px;
-      font-size: 12.5px;
-      font-weight: 600;
-      white-space: nowrap;
-      cursor: pointer;
-    }
+const servico=document.getElementById('servico').value;
 
-    .tab.active {
-      background: var(--espresso);
-      color: #FFF;
-      border-color: var(--espresso);
-    }
+const mensagem=
+`Olá! Meu nome é ${nome} e gostaria de agendar o serviço: ${servico}.`;
 
-    .service-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 15px;
-      margin-bottom: 12px;
-      box-shadow: var(--shadow);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-    }
+window.open(
+`https://wa.me/5511951131347?text=${encodeURIComponent(mensagem)}`,
+'_blank'
+);
 
-    .service-info h3 {
-      font-size: 15px;
-      font-weight: 700;
-      margin-bottom: 3px;
-    }
+});
 
-    .service-info p {
-      font-size: 12px;
-      color: var(--muted);
-      line-height: 1.4;
-    }
+</script>
 
-    .service-meta {
-      margin-top: 8px;
-      display: flex;
-      gap: 10px;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--gold-dark);
-    }
-
-    .btn-select {
-      background: var(--gold-soft);
-      color: var(--gold-dark);
-      border: 1px solid #DFCEB4;
-      padding: 9px 13px;
-      border-radius: 12px;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-
-    .btn-select.selected {
-      background: var(--gold);
-      color: #FFF;
-      border-color: var(--gold);
-    }
-
-    .loyalty-card {
-      background: linear-gradient(135deg, #211914 0%, #3F3126 100%);
-      color: #FFF;
-      border-radius: 20px;
-      padding: 20px;
-      box-shadow: var(--shadow);
-      border: 1px solid rgba(231, 204, 160, 0.28);
-    }
-
-    .loyalty-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 10px;
-    }
-
-    .loyalty-top span {
-      font-size: 11px;
-      letter-spacing: 1.6px;
-      text-transform: uppercase;
-      color: #E7CCA0;
-      font-weight: 700;
-    }
-
-    .stamps {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 8px;
-      margin: 14px 0 6px;
-    }
-
-    .stamp {
-      aspect-ratio: 1;
-      border-radius: 50%;
-      border: 1px dashed rgba(231, 204, 160, 0.55);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 13px;
-      color: #E7CCA0;
-    }
-
-    .stamp.done {
-      background: var(--gold);
-      border: none;
-      color: #FFF;
-      font-weight: 700;
-    }
-
-    .info-box, .booking-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 16px;
-      box-shadow: var(--shadow);
-    }
-
-    .info-row {
-      font-size: 13px;
-      color: var(--text);
-      line-height: 1.55;
-      margin-bottom: 10px;
-    }
-
-    .info-row:last-child {
-      margin-bottom: 0;
-    }
-
-    .btn-map {
-      display: inline-block;
-      margin-top: 8px;
-      text-decoration: none;
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--gold-dark);
-      background: var(--gold-soft);
-      padding: 9px 14px;
-      border-radius: 12px;
-    }
-
-    .field {
-      margin-bottom: 12px;
-    }
-
-    .field label {
-      display: block;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--muted);
-      margin-bottom: 6px;
-    }
-
-    .field input, .field select {
-      width: 100%;
-      padding: 11px 12px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      font-family: inherit;
-      font-size: 14px;
-      color: var(--text);
-    }
-
-    .btn-whatsapp {
-      width: 100%;
-      border: none;
-      border-radius: 14px;
-      padding: 14px;
-      background: var(--espresso);
-      color: #FFF;
-      font-size: 14px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    .demo-note {
-      text-align: center;
-      font-size: 11px;
-      color: var(--muted);
-      padding: 18px 20px 8px;
-    }
-
-    .bottom-bar {
-      position: fixed;
-      bottom: 0;
-      width: 100%;
-      max-width: 440px;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(8px);
-      border-top: 1px solid var(--border);
-      padding: 12px 18px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .bottom-bar small {
-      display: block;
-      font-size: 11px;
-      color: var(--muted);
-    }
-
-    .bottom-bar strong {
-      font-size: 13.5px;
-    }
-
-    .bottom-cta {
-      border: none;
-      border-radius: 12px;
-      background: var(--gold);
-      color: #FFF;
-      padding: 10px 16px;
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-  </style>
-</head>
-<body>
-  <main class="app">
-    <header>
-      <span class="top-pill">Beleza & Estética</span>
-      <h1>Salão Nayane Rocha</h1>
-      <p class="meta-line">Itapevi - SP • Terça a Sábado, 9h às 20h</p>
-      <div class="rating-chip">★ 5,0 de avaliação no Google</div>
-    </header>
-
-    <div class="hero-card">
-      <img
-        src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80"
-        alt="Atendimento de beleza no Salão Nayane Rocha"
-      />
-      <div class="hero-overlay">
-        <small>Experiência VIP</small>
-        <h2>Realce seu visual com elegância</h2>
-        <p>Mechas, cortes, tratamentos capilares, unhas e sobrancelhas com agendamento direto.</p>
-      </div>
-    </div>
-
-    <section>
-      <h2 class="section-title">Menu de Serviços</h2>
-      <p class="section-desc">Selecione o serviço desejado para preencher o agendamento.</p>
-
-      <div class="tabs" id="categoryTabs">
-        <button type="button" class="tab active" data-cat="todos">Todos</button>
-        <button type="button" class="tab" data-cat="cabelos">Cabelos</button>
-        <button type="button" class="tab" data-cat="unhas">Unhas</button>
-        <button type="button" class="tab" data-cat="sobrancelhas">Sobrancelhas</button>
-      </div>
-
-      <div id="servicesList"></div>
-    </section>
-
-    <section>
-      <div class="loyalty-card">
-        <div class="loyalty-top">
-          <span>Cartão Fidelidade VIP</span>
-          <strong>3 / 5 visitas</strong>
-        </div>
-        <p style="font-size: 13px; color: #EFE7DC; line-height: 1.45;">
-          A cada 5 atendimentos no salão, ganhe uma hidratação especial ou esmaltação em gel.
-        </p>
-        <div class="stamps">
-          <div class="stamp done">✓</div>
-          <div class="stamp done">✓</div>
-          <div class="stamp done">✓</div>
-          <div class="stamp">4</div>
-          <div class="stamp">★</div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2 class="section-title">Localização & Horários</h2>
-      <p class="section-desc">Fácil acesso para suas clientes em Itapevi.</p>
-      <div class="info-box">
-        <div class="info-row"><strong>Endereço:</strong> R. dos Maranhenses, 144 — Itapevi, SP</div>
-        <div class="info-row"><strong>Funcionamento:</strong> Terça a Sábado, das 9h às 20h</div>
-        <div class="info-row"><strong>WhatsApp:</strong> (11) 95113-1347</div>
-        <a
-          class="btn-map"
-          href="https://maps.app.goo.gl/GCy9Qrj1w2Q9DTcbA"
-          target="_blank"
-          rel="noopener"
-        >
-          Abrir rota no Google Maps ↗
-        </a>
-      </div>
-    </section>
-
-    <section id="agendar">
-      <h2 class="section-title">Agendamento Rápido</h2>
-      <p class="section-desc">Envie a solicitação direto para o WhatsApp do salão.</p>
-
-      <div class="booking-box">
-        <div class="field">
-          <label for="clientName">Seu nome</label>
-          <input type="text" id="clientName" placeholder="Ex.: Camila Souza" />
-        </div>
-
-        <div class="field">
-          <label for="serviceSelect">Serviço</label>
-          <select id="serviceSelect"></select>
-        </div>
-
-        <div class="field">
-          <label for="daySelect">Preferência de dia e turno</label>
-          <select id="daySelect">
-            <option value="Terça a Sexta • Manhã">Terça a Sexta • Manhã</option>
-            <option value="Terça a Sexta • Tarde">Terça a Sexta • Tarde</option>
-            <option value="Sábado • Manhã">Sábado • Manhã</option>
-            <option value="Sábado • Tarde">Sábado • Tarde</option>
-          </select>
-        </div>
-
-        <button type="button" class="btn-whatsapp" id="sendWhatsappBtn">
-          Solicitar Horário no WhatsApp
-        </button>
-      </div>
-    </section>
-
-    <p class="demo-note">Protótipo demonstrativo • Valores, tempos e fidelidade ilustrativos</p>
-
-    <div class="bottom-bar">
-      <div>
-        <small>Selecionado</small>
-        <strong id="selectedSummary">Corte & Escova Modelada</strong>
-      </div>
-      <button
-        type="button"
-        class="bottom-cta"
-        onclick="document.getElementById('agendar').scrollIntoView({ behavior: 'smooth' })"
-      >
-        Agendar
-      </button>
-    </div>
-  </main>
-
-  <script>
-    const SALON_WHATSAPP = "5511951131347";
-
-    const SERVICES = [
-      { id: "corte", cat: "cabelos", name: "Corte & Escova Modelada", desc: "Visagismo, lavagem relaxante e finalização.", time: "60 min", price: "R$ 95" },
-      { id: "mechas", cat: "cabelos", name: "Mechas & Iluminação Luxury", desc: "Técnica personalizada com proteção dos fios.", time: "210 min", price: "A partir de R$ 380" },
-      { id: "hidra", cat: "cabelos", name: "Hidratação Profunda", desc: "Reconstrução, maciez e brilho intenso.", time: "45 min", price: "R$ 130" },
-      { id: "gel", cat: "unhas", name: "Esmaltação em Gel", desc: "Acabamento impecável e longa duração.", time: "60 min", price: "R$ 85" },
-      { id: "pe-mao", cat: "unhas", name: "Pé & Mão", desc: "Cutilagem cuidadosa e esmaltação tradicional.", time: "75 min", price: "R$ 70" },
-      { id: "design", cat: "sobrancelhas", name: "Design de Sobrancelhas", desc: "Alinhamento natural conforme o rosto.", time: "35 min", price: "R$ 50" }
-    ];
-
-    let selectedId = SERVICES[0].id;
-    let activeCat = "todos";
-
-    const listEl = document.getElementById("servicesList");
-    const selectEl = document.getElementById("serviceSelect");
-    const summaryEl = document.getElementById("selectedSummary");
-
-    function populateSelect() {
-      selectEl.innerHTML = SERVICES.map(s =>
-        `<option value="${s.id}" ${s.id === selectedId ? "selected" : ""}>${s.name} (${s.price})</option>`
-      ).join("");
-    }
-
-    function renderServices() {
-      const items = activeCat === "todos" ? SERVICES : SERVICES.filter(s => s.cat === activeCat);
-      listEl.innerHTML = items.map(s => {
-        const active = s.id === selectedId;
-        return `
-          <div class="service-card">
-            <div class="service-info">
-              <h3>${s.name}</h3>
-              <p>${s.desc}</p>
-              <div class="service-meta">
-                <span>${s.price}</span>
-                <span>• ${s.time}</span>
-              </div>
-            </div>
-            <button type="button" class="btn-select ${active ? "selected" : ""}" onclick="chooseService('${s.id}')">
-              ${active ? "Selecionado ✓" : "Escolher"}
-            </button>
-          </div>
-        `;
-      }).join("");
-    }
-
-    function chooseService(id) {
-      selectedId = id;
-      const found = SERVICES.find(s => s.id === id);
-      if (found) summaryEl.textContent = found.name;
-      populateSelect();
-      renderServices();
-    }
-
-    selectEl.addEventListener("change", (e) => chooseService(e.target.value));
-
-    document.getElementById("categoryTabs").addEventListener("click", (e) => {
-      if (!e.target.classList.contains("tab")) return;
-      document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
-      e.target.classList.add("active");
-      activeCat = e.target.dataset.cat;
-      renderServices();
-    });
-
-    document.getElementById("sendWhatsappBtn").addEventListener("click", () => {
-      const name = document.getElementById("clientName").value.trim() || "Cliente";
-      const service = SERVICES.find(s => s.id === selectedId);
-      const day = document.getElementById("daySelect").value;
-
-      const text = `Olá, Salão Nayane Rocha! ✨\nMeu nome é *${name}* e gostaria de agendar:\n\n• *Serviço:* ${service.name} (${service.price})\n• *Preferência:* ${day}\n\nVocês têm disponibilidade?`;
-      const url = `https://wa.me/${SALON_WHATSAPP}?text=${encodeURIComponent(text)}`;
-      window.open(url, "_blank", "noopener");
-    });
-
-    populateSelect();
-    renderServices();
-  </script>
 </body>
 </html>
