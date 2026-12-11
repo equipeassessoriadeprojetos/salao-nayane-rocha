@@ -5,9 +5,12 @@
 
 <meta charset="UTF-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
 
-<title>Salão Nayane Rocha | Itapevi - SP</title>
+<title>
+Salão Nayane Rocha | Itapevi
+</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
@@ -18,11 +21,11 @@
 --bg:#F8F5F1;
 --surface:#FFFFFF;
 --gold:#B28A4A;
---gold-dark:#8F6A2B;
---text:#171412;
+--gold-dark:#8A642A;
+--text:#181412;
 --muted:#6C645D;
---border:#ECE3D8;
---shadow:0 15px 40px rgba(0,0,0,.08);
+--border:#ECE2D8;
+--shadow:0 15px 35px rgba(0,0,0,.08);
 
 }
 
@@ -38,10 +41,14 @@ scroll-behavior:smooth;
 
 body{
 
-font-family:'Plus Jakarta Sans',sans-serif;
 background:#ECE6DE;
+
+font-family:'Plus Jakarta Sans',sans-serif;
+
 display:flex;
+
 justify-content:center;
+
 color:var(--text);
 
 }
@@ -49,18 +56,25 @@ color:var(--text);
 .app{
 
 width:100%;
+
 max-width:480px;
+
 background:var(--bg);
+
 min-height:100vh;
+
 overflow:hidden;
 
 }
 
 header{
 
-padding:28px 24px;
+padding:30px 22px;
+
 text-align:center;
-background:linear-gradient(
+
+background:
+linear-gradient(
 180deg,
 #EFE5D7,
 #F8F5F1
@@ -71,13 +85,21 @@ background:linear-gradient(
 .tag{
 
 display:inline-block;
-padding:6px 14px;
-border-radius:30px;
-background:#F4ECE0;
+
+padding:7px 14px;
+
+border-radius:50px;
+
+background:#F3EBE1;
+
 font-size:11px;
+
 font-weight:700;
+
 letter-spacing:1px;
+
 color:var(--gold-dark);
+
 margin-bottom:12px;
 
 }
@@ -85,8 +107,11 @@ margin-bottom:12px;
 .logo{
 
 font-family:'Cormorant Garamond',serif;
-font-size:44px;
+
+font-size:46px;
+
 font-weight:600;
+
 line-height:1;
 
 }
@@ -94,21 +119,29 @@ line-height:1;
 .subtitle{
 
 margin-top:10px;
+
 font-size:13px;
+
 color:var(--muted);
 
 }
 
 .rating{
 
-margin-top:14px;
+margin-top:15px;
+
 display:inline-flex;
-gap:6px;
-padding:8px 15px;
+
+padding:8px 16px;
+
+border-radius:50px;
+
 background:white;
-border-radius:40px;
+
 border:1px solid var(--border);
+
 font-size:12px;
+
 font-weight:700;
 
 }
@@ -116,18 +149,25 @@ font-weight:700;
 .hero{
 
 position:relative;
-height:450px;
+
+height:470px;
 
 }
 
 .slide{
 
 position:absolute;
+
 inset:0;
+
 width:100%;
+
 height:100%;
+
 object-fit:cover;
+
 opacity:0;
+
 transition:1s;
 
 }
@@ -141,17 +181,24 @@ opacity:1;
 .hero-overlay{
 
 position:absolute;
+
 inset:0;
-background:linear-gradient(
+
+background:
+linear-gradient(
 180deg,
-rgba(0,0,0,.1),
-rgba(0,0,0,.82)
+rgba(0,0,0,.15),
+rgba(0,0,0,.80)
 );
 
 display:flex;
+
 flex-direction:column;
+
 justify-content:flex-end;
-padding:30px;
+
+padding:28px;
+
 color:white;
 
 }
@@ -159,43 +206,52 @@ color:white;
 .hero-overlay small{
 
 font-size:11px;
-letter-spacing:2px;
+
 font-weight:700;
 
-color:#F7D5A7;
+letter-spacing:2px;
+
+color:#F7D6A9;
 
 }
 
 .hero-overlay h2{
 
 font-family:'Cormorant Garamond',serif;
-font-size:46px;
+
+font-size:48px;
+
 line-height:.95;
+
 margin-top:10px;
 
-}
+}.hero-overlay p{
 
-.hero-overlay p{
+margin-top:14px;
 
-margin-top:12px;
-line-height:1.6;
+line-height:1.7;
+
 font-size:14px;
+
+max-width:320px;
+
 color:#E8DFD6;
 
 }
 
 .cta{
 
-margin-top:18px;
+margin-top:22px;
 
 display:inline-flex;
 
 align-items:center;
+
 justify-content:center;
 
-padding:14px 22px;
+width:100%;
 
-border-radius:14px;
+padding:15px;
 
 background:var(--gold);
 
@@ -205,30 +261,43 @@ text-decoration:none;
 
 font-weight:700;
 
-width:100%;
+border-radius:16px;
+
+transition:.3s;
+
+}
+
+.cta:hover{
+
+background:var(--gold-dark);
 
 }
 
 section{
 
-padding:30px 22px;
+padding:34px 22px;
 
 }
 
 .section-title{
 
 font-family:'Cormorant Garamond',serif;
+
 font-size:38px;
-margin-bottom:8px;
+
+margin-bottom:10px;
 
 }
 
 .section-description{
 
-font-size:14px;
-line-height:1.7;
 color:var(--muted);
-margin-bottom:18px;
+
+line-height:1.8;
+
+font-size:14px;
+
+margin-bottom:20px;
 
 }
 
@@ -236,8 +305,7 @@ margin-bottom:18px;
 
 display:grid;
 
-grid-template-columns:
-1fr 1fr;
+grid-template-columns:1fr 1fr;
 
 gap:10px;
 
@@ -246,9 +314,13 @@ gap:10px;
 .gallery img{
 
 width:100%;
-height:200px;
+
+height:190px;
+
 object-fit:cover;
+
 border-radius:18px;
+
 box-shadow:var(--shadow);
 
 }
@@ -256,29 +328,31 @@ box-shadow:var(--shadow);
 .gallery img:first-child{
 
 grid-column:span 2;
-height:280px;
+
+height:290px;
 
 }
 
 .info-card{
 
 background:white;
-padding:20px;
-border-radius:18px;
+
+padding:22px;
+
+border-radius:22px;
+
 box-shadow:var(--shadow);
-margin-bottom:12px;
 
-}
+line-height:1.8;
 
-.info-card h3{
-
-margin-bottom:8px;
+font-size:14px;
 
 }
 
 .services{
 
 display:grid;
+
 gap:15px;
 
 }
@@ -287,9 +361,9 @@ gap:15px;
 
 background:white;
 
-padding:18px;
+padding:20px;
 
-border-radius:18px;
+border-radius:20px;
 
 box-shadow:var(--shadow);
 
@@ -297,25 +371,30 @@ box-shadow:var(--shadow);
 
 .service h4{
 
-font-size:16px;
+font-size:17px;
 
-margin-bottom:6px;
+margin-bottom:8px;
 
 }
 
 .service p{
 
 font-size:13px;
+
+line-height:1.7;
+
 color:var(--muted);
-line-height:1.5;
 
 }
 
 .service span{
 
 display:block;
+
 margin-top:10px;
+
 font-weight:700;
+
 color:var(--gold-dark);
 
 }
@@ -326,21 +405,22 @@ background:
 linear-gradient(
 135deg,
 #1E1712,
-#443325
+#483627
 );
 
+padding:24px;
+
+border-radius:26px;
+
 color:white;
-
-padding:22px;
-
-border-radius:24px;
 
 }
 
 .club h3{
 
-font-size:28px;
 font-family:'Cormorant Garamond',serif;
+
+font-size:34px;
 
 margin-bottom:10px;
 
@@ -348,30 +428,36 @@ margin-bottom:10px;
 
 .club p{
 
-line-height:1.7;
 font-size:14px;
 
-color:#EEE5DA;
+line-height:1.8;
+
+color:#E8DED4;
 
 }
 
 .stamps{
 
 display:grid;
+
 grid-template-columns:repeat(5,1fr);
-gap:10px;
-margin-top:18px;
+
+gap:12px;
+
+margin-top:20px;
 
 }
 
 .stamp{
 
-height:44px;
+height:48px;
 
 border-radius:50%;
 
 display:flex;
+
 align-items:center;
+
 justify-content:center;
 
 background:rgba(255,255,255,.08);
@@ -382,11 +468,14 @@ background:rgba(255,255,255,.08);
 
 background:var(--gold);
 
-}
+color:white;
 
-.reviews{
+font-weight:700;
+
+}.reviews{
 
 display:grid;
+
 gap:15px;
 
 }
@@ -394,8 +483,11 @@ gap:15px;
 .review{
 
 background:white;
-padding:18px;
-border-radius:18px;
+
+padding:20px;
+
+border-radius:20px;
+
 box-shadow:var(--shadow);
 
 }
@@ -407,12 +499,398 @@ color:#D3A251;
 margin-bottom:8px;
 
 }
+
+.review p{
+
+font-size:14px;
+
+line-height:1.8;
+
+color:var(--muted);
+
+}
+
+.contact{
+
+background:white;
+
+padding:22px;
+
+border-radius:22px;
+
+box-shadow:var(--shadow);
+
+}
+
+.contact-item{
+
+margin-bottom:15px;
+
+}
+
+.contact-item strong{
+
+display:block;
+
+font-size:14px;
+
+margin-bottom:4px;
+
+}
+
+.map-btn{
+
+display:block;
+
+width:100%;
+
+text-align:center;
+
+padding:15px;
+
+margin-top:14px;
+
+border-radius:16px;
+
+background:var(--gold);
+
+color:white;
+
+font-weight:700;
+
+text-decoration:none;
+
+}
+
+.footer{
+
+padding:40px 24px;
+
+text-align:center;
+
+background:#211A15;
+
+color:white;
+
+}
+
+.footer h3{
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:40px;
+
+margin-bottom:10px;
+
+}
+
+.footer p{
+
+opacity:.8;
+
+line-height:1.8;
+
+font-size:14px;
+
+}
+
+.floating-whatsapp{
+
+position:fixed;
+
+bottom:20px;
+
+right:20px;
+
+width:65px;
+
+height:65px;
+
+border-radius:50%;
+
+background:var(--gold);
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+text-decoration:none;
+
+font-size:28px;
+
+color:white;
+
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+
+z-index:999;
+
+}
+
+@media(max-width:480px){
+
+.hero-overlay h2{
+
+font-size:42px;
+
+}
+
+.gallery{
+
+grid-template-columns:1fr;
+
+}
+
+.gallery img:first-child{
+
+grid-column:auto;
+
+}
+
+.gallery img{
+
+height:240px;
+
+}
+
+}
+
+</style>
+
+</head><body>
+
+<div class="app">
+
+<header>
+
+<div class="tag">
+SALÃO PREMIUM • ITAPEVI
+</div>
+
+<h1 class="logo">
+Nayane Rocha
+</h1>
+
+<p class="subtitle">
+Terça a Sábado • 09h às 20h
+</p>
+
+<div class="rating">
+★★★★★ Atendimento Exclusivo
+</div>
+
+</header>
+
+<section class="hero">
+
+<img src="fachada.png" class="slide active" alt="Fachada">
+
+<img src="entrada.png" class="slide" alt="Entrada">
+
+<img src="ambiente.png" class="slide" alt="Ambiente">
+
+<img src="cadeiras.png" class="slide" alt="Estações">
+
+<img src="produtos.png" class="slide" alt="Produtos">
+
+<div class="hero-overlay">
+
+<small>
+BELEZA • ELEGÂNCIA • AUTOESTIMA
+</small>
+
+<h2>
+Transformando
+sua beleza
+em confiança
+</h2>
+
+<p>
+Um espaço sofisticado em Itapevi pensado para oferecer uma experiência única de cuidado, estética e bem-estar.
+</p>
+
+<a
+href="#agendamento"
+class="cta">
+Agendar pelo WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Nosso Espaço
+</h2>
+
+<p class="section-description">
+Ambientes planejados com conforto, requinte e atenção aos mínimos detalhes.
+</p>
+
+<div class="gallery">
+
+<img src="fachada.png" alt="Fachada">
+
+<img src="entrada.png" alt="Entrada">
+
+<img src="ambiente.png" alt="Ambiente Interno">
+
+<img src="cadeiras.png" alt="Estrutura">
+
+<img src="produtos.png" alt="Produtos">
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Sobre o Salão
+</h2>
+
+<div class="info-card">
+
+No Salão Nayane Rocha, cada atendimento é pensado para valorizar sua beleza natural com técnicas modernas, produtos profissionais e atenção aos mínimos detalhes.
+
+Um ambiente acolhedor, elegante e preparado para proporcionar uma experiência diferenciada para cada cliente.
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Serviços
+</h2>
+
+<div class="services">
+
+<div class="service">
+<h4>✨ Mechas & Iluminação</h4>
+<p>Técnicas modernas para realçar a beleza e luminosidade dos fios.</p>
+<span>Atendimento personalizado</span>
+</div>
+
+<div class="service">
+<h4>💇 Corte Feminino</h4>
+<p>Visagismo aplicado para valorizar o estilo e personalidade.</p>
+<span>Resultado sofisticado</span>
+</div>
+
+<div class="service">
+<h4>🧴 Tratamentos Capilares</h4>
+<p>Reconstrução, hidratação e nutrição profissional.</p>
+<span>Cuidado completo</span>
+</div>
+
+<div class="service">
+<h4>👑 Design de Sobrancelhas</h4>
+<p>Harmonia facial e acabamento detalhado.</p>
+<span>Beleza natural</span>
+</div>
+
+<div class="service">
+<h4>💅 Unhas & Esmaltação</h4>
+<p>Acabamento elegante para mãos e pés.</p>
+<span>Detalhes que encantam</span>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="club">
+
+<h3>
+Clube Nayane Rocha
+</h3>
+
+<p>
+Clientes especiais merecem benefícios especiais. Acumule visitas e tenha acesso a vantagens exclusivas.
+</p>
+
+<div class="stamps">
+
+<div class="stamp done">✓</div>
+
+<div class="stamp done">✓</div>
+
+<div class="stamp done">✓</div>
+
+<div class="stamp">4</div>
+
+<div class="stamp">★</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Avaliações
+</h2>
+
+<div class="reviews">
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>Atendimento impecável e ambiente encantador.</p>
+</div>
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>Profissionalismo, atenção e resultados incríveis.</p>
+</div>
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>Experiência diferenciada do início ao fim.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="agendamento">
+
+<h2 class="section-title">
+Contato
+</h2>
+
+<div class="contact">
+
+<div class="contact-item">
+<strong>WhatsApp</strong>
+(11) 95113-1347
+</div>
+
+<div class="contact-item">
+<strong>Endereço</strong>
+Rua dos Maranhenses, 144<br>
+Itapevi - SP
+</div>
+
+<div class="contact-item">
+<strong>Funcionamento</strong>
+Terça a Sábado<br>
+09h às 20h
+</div>
+
+<a
+class="map-btn"
 target="_blank"
-
 href="https://maps.app.goo.gl/GCy9Qrj1w2Q9DTcbA">
-
 Abrir no Google Maps
-
 </a>
 
 </div>
@@ -422,15 +900,11 @@ Abrir no Google Maps
 <footer class="footer">
 
 <h3>
-
 Nayane Rocha
-
 </h3>
 
 <p>
-
 Beleza, elegância e cuidado em cada detalhe.
-
 </p>
 
 </footer>
@@ -438,15 +912,10 @@ Beleza, elegância e cuidado em cada detalhe.
 </div>
 
 <a
-
 href="https://wa.me/5511951131347"
-
 target="_blank"
-
 class="floating-whatsapp">
-
 💬
-
 </a>
 
 <script>
@@ -455,6 +924,8 @@ const slides =
 document.querySelectorAll('.slide');
 
 let currentSlide = 0;
+
+if(slides.length > 0){
 
 setInterval(() => {
 
@@ -476,7 +947,895 @@ slides[currentSlide]
 
 },3000);
 
+}
+
 </script>
 
 </body>
+
+</html><body>
+
+<div class="app">
+
+<header>
+
+<div class="tag">
+SALÃO PREMIUM • ITAPEVI
+</div>
+
+<h1 class="logo">
+Nayane Rocha
+</h1>
+
+<p class="subtitle">
+Terça a Sábado • 09h às 20h
+</p>
+
+<div class="rating">
+★★★★★ Atendimento Exclusivo
+</div>
+
+</header>
+
+<section class="hero">
+
+<img src="fachada.png" class="slide active" alt="Fachada">
+
+<img src="entrada.png" class="slide" alt="Entrada">
+
+<img src="ambiente.png" class="slide" alt="Ambiente">
+
+<img src="cadeiras.png" class="slide" alt="Estações">
+
+<img src="produtos.png" class="slide" alt="Produtos">
+
+<div class="hero-overlay">
+
+<small>
+BELEZA • ELEGÂNCIA • AUTOESTIMA
+</small>
+
+<h2>
+Transformando
+sua beleza
+em confiança
+</h2>
+
+<p>
+Um espaço sofisticado em Itapevi pensado para oferecer uma experiência única de cuidado, estética e bem-estar.
+</p>
+
+<a
+href="#agendamento"
+class="cta">
+Agendar pelo WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Nosso Espaço
+</h2>
+
+<p class="section-description">
+Ambientes planejados com conforto, requinte e atenção aos mínimos detalhes.
+</p>
+
+<div class="gallery">
+
+<img src="fachada.png" alt="Fachada">
+
+<img src="entrada.png" alt="Entrada">
+
+<img src="ambiente.png" alt="Ambiente Interno">
+
+<img src="cadeiras.png" alt="Estrutura">
+
+<img src="produtos.png" alt="Produtos">
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Sobre o Salão
+</h2>
+
+<div class="info-card">
+
+No Salão Nayane Rocha, cada atendimento é pensado para valorizar sua beleza natural com técnicas modernas, produtos profissionais e atenção aos mínimos detalhes.
+
+Um ambiente acolhedor, elegante e preparado para proporcionar uma experiência diferenciada para cada cliente.
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Serviços
+</h2>
+
+<div class="services">
+
+<div class="service">
+<h4>✨ Mechas & Iluminação</h4>
+<p>Técnicas modernas para realçar a beleza e luminosidade dos fios.</p>
+<span>Atendimento personalizado</span>
+</div>
+
+<div class="service">
+<h4>💇 Corte Feminino</h4>
+<p>Visagismo aplicado para valorizar o estilo e personalidade.</p>
+<span>Resultado sofisticado</span>
+</div>
+
+<div class="service">
+<h4>🧴 Tratamentos Capilares</h4>
+<p>Reconstrução, hidratação e nutrição profissional.</p>
+<span>Cuidado completo</span>
+</div>
+
+<div class="service">
+<h4>👑 Design de Sobrancelhas</h4>
+<p>Harmonia facial e acabamento detalhado.</p>
+<span>Beleza natural</span>
+</div>
+
+<div class="service">
+<h4>💅 Unhas & Esmaltação</h4>
+<p>Acabamento elegante para mãos e pés.</p>
+<span>Detalhes que encantam</span>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="club">
+
+<h3>
+Clube Nayane Rocha
+</h3>
+
+<p>
+Clientes especiais merecem benefícios especiais. Acumule visitas e tenha acesso a vantagens exclusivas.
+</p>
+
+<div class="stamps">
+
+<div class="stamp done">✓</div>
+
+<div class="stamp done">✓</div>
+
+<div class="stamp done">✓</div>
+
+<div class="stamp">4</div>
+
+<div class="stamp">★</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Avaliações
+</h2>
+
+<div class="reviews">
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>Atendimento impecável e ambiente encantador.</p>
+</div>
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>Profissionalismo, atenção e resultados incríveis.</p>
+</div>
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>Experiência diferenciada do início ao fim.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="agendamento">
+
+<h2 class="section-title">
+Contato
+</h2>
+
+<div class="contact">
+
+<div class="contact-item">
+<strong>WhatsApp</strong>
+(11) 95113-1347
+</div>
+
+<div class="contact-item">
+<strong>Endereço</strong>
+Rua dos Maranhenses, 144<br>
+Itapevi - SP
+</div>
+
+<div class="contact-item">
+<strong>Funcionamento</strong>
+Terça a Sábado<br>
+09h às 20h
+</div>
+
+<a
+class="map-btn"
+target="_blank"
+href="https://maps.app.goo.gl/GCy9Qrj1w2Q9DTcbA">
+Abrir no Google Maps
+</a>
+
+</div>
+
+</section>
+
+<footer class="footer">
+
+<h3>
+Nayane Rocha
+</h3>
+
+<p>
+Beleza, elegância e cuidado em cada detalhe.
+</p>
+
+</footer>
+
+</div>
+
+<a
+href="https://wa.me/5511951131347"
+target="_blank"
+class="floating-whatsapp">
+💬
+</a>
+
+<script>
+
+const slides =
+document.querySelectorAll('.slide');
+
+let currentSlide = 0;
+
+if(slides.length > 0){
+
+setInterval(() => {
+
+slides[currentSlide]
+.classList
+.remove('active');
+
+currentSlide++;
+
+if(currentSlide >= slides.length){
+
+currentSlide = 0;
+
+}
+
+slides[currentSlide]
+.classList
+.add('active');
+
+},3000);
+
+}
+
+</script>
+
+</body>
+
+</html><body>
+
+<div class="app">
+
+<header>
+
+<div class="tag">
+SALÃO PREMIUM • ITAPEVI
+</div>
+
+<h1 class="logo">
+Nayane Rocha
+</h1>
+
+<p class="subtitle">
+Terça a Sábado • 09h às 20h
+</p>
+
+<div class="rating">
+★★★★★ Atendimento Exclusivo
+</div>
+
+</header>
+
+<section class="hero">
+
+<img src="fachada.png" class="slide active" alt="Fachada">
+
+<img src="entrada.png" class="slide" alt="Entrada">
+
+<img src="ambiente.png" class="slide" alt="Ambiente">
+
+<img src="cadeiras.png" class="slide" alt="Estações">
+
+<img src="produtos.png" class="slide" alt="Produtos">
+
+<div class="hero-overlay">
+
+<small>
+BELEZA • ELEGÂNCIA • AUTOESTIMA
+</small>
+
+<h2>
+Transformando
+sua beleza
+em confiança
+</h2>
+
+<p>
+Um espaço sofisticado em Itapevi pensado para oferecer uma experiência única de cuidado, estética e bem-estar.
+</p>
+
+<a
+href="#agendamento"
+class="cta">
+Agendar pelo WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Nosso Espaço
+</h2>
+
+<p class="section-description">
+Ambientes planejados com conforto, requinte e atenção aos mínimos detalhes.
+</p>
+
+<div class="gallery">
+
+<img src="fachada.png" alt="Fachada">
+
+<img src="entrada.png" alt="Entrada">
+
+<img src="ambiente.png" alt="Ambiente Interno">
+
+<img src="cadeiras.png" alt="Estrutura">
+
+<img src="produtos.png" alt="Produtos">
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Sobre o Salão
+</h2>
+
+<div class="info-card">
+
+No Salão Nayane Rocha, cada atendimento é pensado para valorizar sua beleza natural com técnicas modernas, produtos profissionais e atenção aos mínimos detalhes.
+
+Um ambiente acolhedor, elegante e preparado para proporcionar uma experiência diferenciada para cada cliente.
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Serviços
+</h2>
+
+<div class="services">
+
+<div class="service">
+<h4>✨ Mechas & Iluminação</h4>
+<p>Técnicas modernas para realçar a beleza e luminosidade dos fios.</p>
+<span>Atendimento personalizado</span>
+</div>
+
+<div class="service">
+<h4>💇 Corte Feminino</h4>
+<p>Visagismo aplicado para valorizar o estilo e personalidade.</p>
+<span>Resultado sofisticado</span>
+</div>
+
+<div class="service">
+<h4>🧴 Tratamentos Capilares</h4>
+<p>Reconstrução, hidratação e nutrição profissional.</p>
+<span>Cuidado completo</span>
+</div>
+
+<div class="service">
+<h4>👑 Design de Sobrancelhas</h4>
+<p>Harmonia facial e acabamento detalhado.</p>
+<span>Beleza natural</span>
+</div>
+
+<div class="service">
+<h4>💅 Unhas & Esmaltação</h4>
+<p>Acabamento elegante para mãos e pés.</p>
+<span>Detalhes que encantam</span>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="club">
+
+<h3>
+Clube Nayane Rocha
+</h3>
+
+<p>
+Clientes especiais merecem benefícios especiais. Acumule visitas e tenha acesso a vantagens exclusivas.
+</p>
+
+<div class="stamps">
+
+<div class="stamp done">✓</div>
+
+<div class="stamp done">✓</div>
+
+<div class="stamp done">✓</div>
+
+<div class="stamp">4</div>
+
+<div class="stamp">★</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Avaliações
+</h2>
+
+<div class="reviews">
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>Atendimento impecável e ambiente encantador.</p>
+</div>
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>Profissionalismo, atenção e resultados incríveis.</p>
+</div>
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>Experiência diferenciada do início ao fim.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="agendamento">
+
+<h2 class="section-title">
+Contato
+</h2>
+
+<div class="contact">
+
+<div class="contact-item">
+<strong>WhatsApp</strong>
+(11) 95113-1347
+</div>
+
+<div class="contact-item">
+<strong>Endereço</strong>
+Rua dos Maranhenses, 144<br>
+Itapevi - SP
+</div>
+
+<div class="contact-item">
+<strong>Funcionamento</strong>
+Terça a Sábado<br>
+09h às 20h
+</div>
+
+<a
+class="map-btn"
+target="_blank"
+href="https://maps.app.goo.gl/GCy9Qrj1w2Q9DTcbA">
+Abrir no Google Maps
+</a>
+
+</div>
+
+</section>
+
+<footer class="footer">
+
+<h3>
+Nayane Rocha
+</h3>
+
+<p>
+Beleza, elegância e cuidado em cada detalhe.
+</p>
+
+</footer>
+
+</div>
+
+<a
+href="https://wa.me/5511951131347"
+target="_blank"
+class="floating-whatsapp">
+💬
+</a>
+
+<script>
+
+const slides =
+document.querySelectorAll('.slide');
+
+let currentSlide = 0;
+
+if(slides.length > 0){
+
+setInterval(() => {
+
+slides[currentSlide]
+.classList
+.remove('active');
+
+currentSlide++;
+
+if(currentSlide >= slides.length){
+
+currentSlide = 0;
+
+}
+
+slides[currentSlide]
+.classList
+.add('active');
+
+},3000);
+
+}
+
+</script>
+
+</body>
+
+</html><body>
+
+<div class="app">
+
+<header>
+
+<div class="tag">
+SALÃO PREMIUM • ITAPEVI
+</div>
+
+<h1 class="logo">
+Nayane Rocha
+</h1>
+
+<p class="subtitle">
+Terça a Sábado • 09h às 20h
+</p>
+
+<div class="rating">
+★★★★★ Atendimento Exclusivo
+</div>
+
+</header>
+
+<section class="hero">
+
+<img src="fachada.png" class="slide active" alt="Fachada">
+
+<img src="entrada.png" class="slide" alt="Entrada">
+
+<img src="ambiente.png" class="slide" alt="Ambiente">
+
+<img src="cadeiras.png" class="slide" alt="Estações">
+
+<img src="produtos.png" class="slide" alt="Produtos">
+
+<div class="hero-overlay">
+
+<small>
+BELEZA • ELEGÂNCIA • AUTOESTIMA
+</small>
+
+<h2>
+Transformando
+sua beleza
+em confiança
+</h2>
+
+<p>
+Um espaço sofisticado em Itapevi pensado para oferecer uma experiência única de cuidado, estética e bem-estar.
+</p>
+
+<a
+href="#agendamento"
+class="cta">
+Agendar pelo WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Nosso Espaço
+</h2>
+
+<p class="section-description">
+Ambientes planejados com conforto, requinte e atenção aos mínimos detalhes.
+</p>
+
+<div class="gallery">
+
+<img src="fachada.png" alt="Fachada">
+
+<img src="entrada.png" alt="Entrada">
+
+<img src="ambiente.png" alt="Ambiente Interno">
+
+<img src="cadeiras.png" alt="Estrutura">
+
+<img src="produtos.png" alt="Produtos">
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Sobre o Salão
+</h2>
+
+<div class="info-card">
+
+No Salão Nayane Rocha, cada atendimento é pensado para valorizar sua beleza natural com técnicas modernas, produtos profissionais e atenção aos mínimos detalhes.
+
+Um ambiente acolhedor, elegante e preparado para proporcionar uma experiência diferenciada para cada cliente.
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Serviços
+</h2>
+
+<div class="services">
+
+<div class="service">
+<h4>✨ Mechas & Iluminação</h4>
+<p>Técnicas modernas para realçar a beleza e luminosidade dos fios.</p>
+<span>Atendimento personalizado</span>
+</div>
+
+<div class="service">
+<h4>💇 Corte Feminino</h4>
+<p>Visagismo aplicado para valorizar o estilo e personalidade.</p>
+<span>Resultado sofisticado</span>
+</div>
+
+<div class="service">
+<h4>🧴 Tratamentos Capilares</h4>
+<p>Reconstrução, hidratação e nutrição profissional.</p>
+<span>Cuidado completo</span>
+</div>
+
+<div class="service">
+<h4>👑 Design de Sobrancelhas</h4>
+<p>Harmonia facial e acabamento detalhado.</p>
+<span>Beleza natural</span>
+</div>
+
+<div class="service">
+<h4>💅 Unhas & Esmaltação</h4>
+<p>Acabamento elegante para mãos e pés.</p>
+<span>Detalhes que encantam</span>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="club">
+
+<h3>
+Clube Nayane Rocha
+</h3>
+
+<p>
+Clientes especiais merecem benefícios especiais. Acumule visitas e tenha acesso a vantagens exclusivas.
+</p>
+
+<div class="stamps">
+
+<div class="stamp done">✓</div>
+
+<div class="stamp done">✓</div>
+
+<div class="stamp done">✓</div>
+
+<div class="stamp">4</div>
+
+<div class="stamp">★</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Avaliações
+</h2>
+
+<div class="reviews">
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>Atendimento impecável e ambiente encantador.</p>
+</div>
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>Profissionalismo, atenção e resultados incríveis.</p>
+</div>
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>Experiência diferenciada do início ao fim.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="agendamento">
+
+<h2 class="section-title">
+Contato
+</h2>
+
+<div class="contact">
+
+<div class="contact-item">
+<strong>WhatsApp</strong>
+(11) 95113-1347
+</div>
+
+<div class="contact-item">
+<strong>Endereço</strong>
+Rua dos Maranhenses, 144<br>
+Itapevi - SP
+</div>
+
+<div class="contact-item">
+<strong>Funcionamento</strong>
+Terça a Sábado<br>
+09h às 20h
+</div>
+
+<a
+class="map-btn"
+target="_blank"
+href="https://maps.app.goo.gl/GCy9Qrj1w2Q9DTcbA">
+Abrir no Google Maps
+</a>
+
+</div>
+
+</section>
+
+<footer class="footer">
+
+<h3>
+Nayane Rocha
+</h3>
+
+<p>
+Beleza, elegância e cuidado em cada detalhe.
+</p>
+
+</footer>
+
+</div>
+
+<a
+href="https://wa.me/5511951131347"
+target="_blank"
+class="floating-whatsapp">
+💬
+</a>
+
+<script>
+
+const slides =
+document.querySelectorAll('.slide');
+
+let currentSlide = 0;
+
+if(slides.length > 0){
+
+setInterval(() => {
+
+slides[currentSlide]
+.classList
+.remove('active');
+
+currentSlide++;
+
+if(currentSlide >= slides.length){
+
+currentSlide = 0;
+
+}
+
+slides[currentSlide]
+.classList
+.add('active');
+
+},3000);
+
+}
+
+</script>
+
+</body>
+
 </html>
