@@ -1,72 +1,480 @@
-<option>Mechas & Iluminação</option>
-<option>Hidratação Profunda</option>
-<option>Design de Sobrancelhas</option>
-</select>
+<!DOCTYPE html>
+<html lang="pt-BR">
 
-<button class="whatsapp-btn" id="agendarBtn">
-Solicitar Horário no WhatsApp
-</button>
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Salão Nayane Rocha | Itapevi - SP</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+
+--bg:#F8F5F1;
+--surface:#FFFFFF;
+--gold:#B28A4A;
+--gold-dark:#8F6A2B;
+--text:#171412;
+--muted:#6C645D;
+--border:#ECE3D8;
+--shadow:0 15px 40px rgba(0,0,0,.08);
+
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Plus Jakarta Sans',sans-serif;
+background:#ECE6DE;
+display:flex;
+justify-content:center;
+color:var(--text);
+
+}
+
+.app{
+
+width:100%;
+max-width:480px;
+background:var(--bg);
+min-height:100vh;
+overflow:hidden;
+
+}
+
+header{
+
+padding:28px 24px;
+text-align:center;
+background:linear-gradient(
+180deg,
+#EFE5D7,
+#F8F5F1
+);
+
+}
+
+.tag{
+
+display:inline-block;
+padding:6px 14px;
+border-radius:30px;
+background:#F4ECE0;
+font-size:11px;
+font-weight:700;
+letter-spacing:1px;
+color:var(--gold-dark);
+margin-bottom:12px;
+
+}
+
+.logo{
+
+font-family:'Cormorant Garamond',serif;
+font-size:44px;
+font-weight:600;
+line-height:1;
+
+}
+
+.subtitle{
+
+margin-top:10px;
+font-size:13px;
+color:var(--muted);
+
+}
+
+.rating{
+
+margin-top:14px;
+display:inline-flex;
+gap:6px;
+padding:8px 15px;
+background:white;
+border-radius:40px;
+border:1px solid var(--border);
+font-size:12px;
+font-weight:700;
+
+}
+
+.hero{
+
+position:relative;
+height:450px;
+
+}
+
+.slide{
+
+position:absolute;
+inset:0;
+width:100%;
+height:100%;
+object-fit:cover;
+opacity:0;
+transition:1s;
+
+}
+
+.slide.active{
+
+opacity:1;
+
+}
+
+.hero-overlay{
+
+position:absolute;
+inset:0;
+background:linear-gradient(
+180deg,
+rgba(0,0,0,.1),
+rgba(0,0,0,.82)
+);
+
+display:flex;
+flex-direction:column;
+justify-content:flex-end;
+padding:30px;
+color:white;
+
+}
+
+.hero-overlay small{
+
+font-size:11px;
+letter-spacing:2px;
+font-weight:700;
+
+color:#F7D5A7;
+
+}
+
+.hero-overlay h2{
+
+font-family:'Cormorant Garamond',serif;
+font-size:46px;
+line-height:.95;
+margin-top:10px;
+
+}
+
+.hero-overlay p{
+
+margin-top:12px;
+line-height:1.6;
+font-size:14px;
+color:#E8DFD6;
+
+}
+
+.cta{
+
+margin-top:18px;
+
+display:inline-flex;
+
+align-items:center;
+justify-content:center;
+
+padding:14px 22px;
+
+border-radius:14px;
+
+background:var(--gold);
+
+color:white;
+
+text-decoration:none;
+
+font-weight:700;
+
+width:100%;
+
+}
+
+section{
+
+padding:30px 22px;
+
+}
+
+.section-title{
+
+font-family:'Cormorant Garamond',serif;
+font-size:38px;
+margin-bottom:8px;
+
+}
+
+.section-description{
+
+font-size:14px;
+line-height:1.7;
+color:var(--muted);
+margin-bottom:18px;
+
+}
+
+.gallery{
+
+display:grid;
+
+grid-template-columns:
+1fr 1fr;
+
+gap:10px;
+
+}
+
+.gallery img{
+
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:18px;
+box-shadow:var(--shadow);
+
+}
+
+.gallery img:first-child{
+
+grid-column:span 2;
+height:280px;
+
+}
+
+.info-card{
+
+background:white;
+padding:20px;
+border-radius:18px;
+box-shadow:var(--shadow);
+margin-bottom:12px;
+
+}
+
+.info-card h3{
+
+margin-bottom:8px;
+
+}
+
+.services{
+
+display:grid;
+gap:15px;
+
+}
+
+.service{
+
+background:white;
+
+padding:18px;
+
+border-radius:18px;
+
+box-shadow:var(--shadow);
+
+}
+
+.service h4{
+
+font-size:16px;
+
+margin-bottom:6px;
+
+}
+
+.service p{
+
+font-size:13px;
+color:var(--muted);
+line-height:1.5;
+
+}
+
+.service span{
+
+display:block;
+margin-top:10px;
+font-weight:700;
+color:var(--gold-dark);
+
+}
+
+.club{
+
+background:
+linear-gradient(
+135deg,
+#1E1712,
+#443325
+);
+
+color:white;
+
+padding:22px;
+
+border-radius:24px;
+
+}
+
+.club h3{
+
+font-size:28px;
+font-family:'Cormorant Garamond',serif;
+
+margin-bottom:10px;
+
+}
+
+.club p{
+
+line-height:1.7;
+font-size:14px;
+
+color:#EEE5DA;
+
+}
+
+.stamps{
+
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:10px;
+margin-top:18px;
+
+}
+
+.stamp{
+
+height:44px;
+
+border-radius:50%;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+background:rgba(255,255,255,.08);
+
+}
+
+.done{
+
+background:var(--gold);
+
+}
+
+.reviews{
+
+display:grid;
+gap:15px;
+
+}
+
+.review{
+
+background:white;
+padding:18px;
+border-radius:18px;
+box-shadow:var(--shadow);
+
+}
+
+.review .stars{
+
+color:#D3A251;
+
+margin-bottom:8px;
+
+}
+target="_blank"
+
+href="https://maps.app.goo.gl/GCy9Qrj1w2Q9DTcbA">
+
+Abrir no Google Maps
+
+</a>
 
 </div>
 
 </section>
 
-<a class="floating"
+<footer class="footer">
+
+<h3>
+
+Nayane Rocha
+
+</h3>
+
+<p>
+
+Beleza, elegância e cuidado em cada detalhe.
+
+</p>
+
+</footer>
+
+</div>
+
+<a
+
 href="https://wa.me/5511951131347"
-target="_blank">
+
+target="_blank"
+
+class="floating-whatsapp">
+
 💬
+
 </a>
-
-<div class="bottom">
-
-<div>
-<small>WhatsApp</small><br>
-<strong>(11) 95113-1347</strong>
-</div>
-
-<button onclick="document.getElementById('agendar').scrollIntoView({behavior:'smooth'})">
-Agendar
-</button>
-
-</div>
-
-</main>
 
 <script>
 
-const slides=document.querySelectorAll('.slide');
+const slides =
+document.querySelectorAll('.slide');
 
-let current=0;
+let currentSlide = 0;
 
-setInterval(()=>{
+setInterval(() => {
 
-slides[current].classList.remove('active');
+slides[currentSlide]
+.classList
+.remove('active');
 
-current++;
+currentSlide++;
 
-if(current>=slides.length){
-current=0;
+if(currentSlide >= slides.length){
+
+currentSlide = 0;
+
 }
 
-slides[current].classList.add('active');
+slides[currentSlide]
+.classList
+.add('active');
 
 },3000);
-
-document.getElementById('agendarBtn').addEventListener('click',()=>{
-
-const nome=document.getElementById('nome').value || 'Cliente';
-
-const servico=document.getElementById('servico').value;
-
-const mensagem=
-`Olá! Meu nome é ${nome} e gostaria de agendar o serviço: ${servico}.`;
-
-window.open(
-`https://wa.me/5511951131347?text=${encodeURIComponent(mensagem)}`,
-'_blank'
-);
-
-});
 
 </script>
 
